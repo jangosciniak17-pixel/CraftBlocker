@@ -1,0 +1,4 @@
+name: CraftBlocker
+version: 1.0
+main: me.server.craftblocker.CraftBlocker
+api-version: 1.21

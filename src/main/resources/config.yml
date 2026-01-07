@@ -1,0 +1,8 @@
+blocked-items:
+  - MACE
+  - SHIELD
+  - END_CRYSTAL
+
+messages:
+  player-craft: "&cCraftowanie &e%item% &cjest zablokowane!"
+  crafter-craft: "&cAuto Crafter nie moze craftowac &e%item%&c!"
